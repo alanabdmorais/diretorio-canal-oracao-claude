@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Canal Oração — Diretório Central</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=JetBrains+Mono:wght@400;500&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="grain"></div>
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="header-inner">
+      <div class="brand">
+        <span class="brand-icon">✦</span>
+        <span class="brand-name">Canal Oração</span>
+        <span class="brand-sub">Diretório Central</span>
+      </div>
+      <div class="header-actions">
+        <button class="btn-header" id="btnAddEtapa" title="Adicionar nova etapa">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Nova Etapa
+        </button>
+        <button class="btn-header btn-ghost" id="btnExport" title="Exportar dados">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Exportar
+        </button>
+      </div>
+    </div>
+    <!-- NAV TABS -->
+    <nav class="nav-tabs" id="navTabs">
+      <button class="nav-tab active" data-section="visao-geral">Visão Geral</button>
+      <button class="nav-tab" data-section="etapa-1">Etapa 1: Extração</button>
+      <button class="nav-tab" data-section="etapa-2">Etapa 2: Oração</button>
+      <button class="nav-tab" data-section="etapa-3">Etapa 3: Produção</button>
+      <button class="nav-tab" data-section="documentacao">Documentação</button>
+      <!-- abas dinâmicas inseridas aqui pelo JS -->
+    </nav>
+  </header>
+
+  <!-- MAIN -->
+  <main class="main" id="mainContent">
+
+    <!-- SEÇÃO: VISÃO GERAL -->
+    <section class="section active" id="sec-visao-geral">
+      <div class="section-header">
+        <h2 class="section-title">Visão Geral</h2>
+        <p class="section-desc">Fluxo completo de produção do Canal Oração</p>
+      </div>
+
+      <!-- Diagrama do fluxo -->
+      <div class="flow-diagram" id="flowDiagram"></div>
+
+      <!-- Stats -->
+      <div class="stats-row" id="statsRow"></div>
+
+      <!-- Links rápidos -->
+      <div class="quick-links" id="quickLinks"></div>
+    </section>
+
+    <!-- SEÇÃO: ETAPA 1 -->
+    <section class="section" id="sec-etapa-1">
+      <div class="section-header-row">
+        <div>
+          <h2 class="section-title">Etapa 1: Extração de Conhecimento</h2>
+          <p class="section-desc">Ferramentas e processos de extração de conteúdo</p>
+        </div>
+        <button class="btn-add-card" data-etapa="etapa-1">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Adicionar Card
+        </button>
+      </div>
+      <div class="notas-area" data-etapa="etapa-1"></div>
+      <div class="cards-grid" id="cards-etapa-1"></div>
+    </section>
+
+    <!-- SEÇÃO: ETAPA 2 -->
+    <section class="section" id="sec-etapa-2">
+      <div class="section-header-row">
+        <div>
+          <h2 class="section-title">Etapa 2: Geração da Oração</h2>
+          <p class="section-desc">Prompts, modelos e ferramentas de geração</p>
+        </div>
+        <button class="btn-add-card" data-etapa="etapa-2">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Adicionar Card
+        </button>
+      </div>
+      <div class="notas-area" data-etapa="etapa-2"></div>
+      <div class="cards-grid" id="cards-etapa-2"></div>
+    </section>
+
+    <!-- SEÇÃO: ETAPA 3 -->
+    <section class="section" id="sec-etapa-3">
+      <div class="section-header-row">
+        <div>
+          <h2 class="section-title">Etapa 3: Produção do Vídeo</h2>
+          <p class="section-desc">Edição, exportação e publicação</p>
+        </div>
+        <button class="btn-add-card" data-etapa="etapa-3">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+          Adicionar Card
+        </button>
+      </div>
+      <div class="notas-area" data-etapa="etapa-3"></div>
+      <div class="cards-grid" id="cards-etapa-3"></div>
+    </section>
+
+    <!-- SEÇÃO: DOCUMENTAÇÃO -->
+    <section class="section" id="sec-documentacao">
+      <div class="section-header">
+        <h2 class="section-title">Documentação</h2>
+        <p class="section-desc">Arquivos de referência, fluxos e configurações</p>
+      </div>
+      <div class="cards-grid">
+        <div class="card card-doc">
+          <div class="card-type-badge badge-instrucao">Documento</div>
+          <h3 class="card-title">Fluxo Completo</h3>
+          <p class="card-desc">Documentação do fluxo completo de produção do Canal Oração.</p>
+          <div class="card-footer">
+            <span class="status-dot status-ativo"></span><span class="status-label">Ativo</span>
+            <a class="card-link" href="docs/fluxo_completo.md" target="_blank">Abrir</a>
+          </div>
+        </div>
+        <div class="card card-doc">
+          <div class="card-type-badge badge-chaveapi">Chave API</div>
+          <h3 class="card-title">Chaves de API</h3>
+          <p class="card-desc">Localização das chaves de API utilizadas nos projetos. Nenhum valor é salvo aqui.</p>
+          <div class="card-footer">
+            <span class="status-dot status-ativo"></span><span class="status-label">Ativo</span>
+            <a class="card-link" href="docs/chaves_api.md" target="_blank">Abrir</a>
+          </div>
+        </div>
+        <div class="card card-doc">
+          <div class="card-type-badge badge-instrucao">Instruções</div>
+          <h3 class="card-title">Instruções de Uso</h3>
+          <p class="card-desc">Pasta com instruções detalhadas de uso de cada ferramenta.</p>
+          <div class="card-footer">
+            <span class="status-dot status-ativo"></span><span class="status-label">Ativo</span>
+            <a class="card-link" href="docs/instrucoes_uso/" target="_blank">Abrir pasta</a>
+          </div>
+        </div>
+        <div class="card card-doc">
+          <div class="card-type-badge badge-backup">Backup</div>
+          <h3 class="card-title">Backups de Projetos</h3>
+          <p class="card-desc">Pasta com backups dos projetos em formato .md.</p>
+          <div class="card-footer">
+            <span class="status-dot status-ativo"></span><span class="status-label">Ativo</span>
+            <a class="card-link" href="docs/backups_projetos/" target="_blank">Abrir pasta</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SEÇÕES DINÂMICAS inseridas pelo JS -->
+
+  </main>
+
+  <!-- TOAST -->
+  <div class="toast" id="toast"></div>
+
+  <!-- ══════════════════════════════════════════
+       MODAIS
+  ══════════════════════════════════════════ -->
+
+  <!-- Modal: Adicionar/Editar Card -->
+  <div class="modal-overlay hidden" id="modalCard">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalCardTitle">Adicionar Card</h3>
+        <button class="modal-close" data-close="modalCard">✕</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="cardEtapa" />
+        <input type="hidden" id="cardId" />
+
+        <label class="field-label">Tipo</label>
+        <select class="field-input" id="cardTipo">
+          <option value="ferramenta">Ferramenta</option>
+          <option value="instrucao">Instrução</option>
+          <option value="prompt">Prompt</option>
+          <option value="planilha">Planilha</option>
+          <option value="backup">Backup</option>
+          <option value="chaveapi">Chave API</option>
+          <option value="atalho">Atalho</option>
+        </select>
+
+        <label class="field-label">Título *</label>
+        <input class="field-input" type="text" id="cardTituloInput" placeholder="Nome do card" />
+
+        <label class="field-label">Descrição</label>
+        <textarea class="field-input field-textarea" id="cardDescInput" placeholder="Descrição opcional..." rows="3"></textarea>
+
+        <label class="field-label">Link (URL ou caminho)</label>
+        <input class="field-input" type="text" id="cardLinkInput" placeholder="https:// ou caminho relativo" />
+
+        <label class="field-label">Status</label>
+        <select class="field-input" id="cardStatus">
+          <option value="desenvolvimento">Em desenvolvimento</option>
+          <option value="ativo">Ativo</option>
+          <option value="concluido">Concluído</option>
+        </select>
+
+        <div id="campoComando">
+          <label class="field-label">Comando / Conteúdo para copiar</label>
+          <textarea class="field-input field-textarea field-mono" id="cardComandoInput" placeholder="Comando, script ou prompt..." rows="4"></textarea>
+        </div>
+
+        <div id="campoChaveApi" class="hidden">
+          <label class="field-label">Local onde a chave está guardada</label>
+          <input class="field-input" type="text" id="cardChaveLocal" placeholder="Ex: arquivo .env na pasta X, variável de ambiente..." />
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-modal-cancel" data-close="modalCard">Cancelar</button>
+        <button class="btn-modal-confirm" id="btnSalvarCard">Salvar Card</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Adicionar Etapa -->
+  <div class="modal-overlay hidden" id="modalEtapa">
+    <div class="modal modal-sm">
+      <div class="modal-header">
+        <h3 class="modal-title">Nova Etapa</h3>
+        <button class="modal-close" data-close="modalEtapa">✕</button>
+      </div>
+      <div class="modal-body">
+        <label class="field-label">Nome da Etapa *</label>
+        <input class="field-input" type="text" id="etapaNomeInput" placeholder="Ex: Etapa 4: Publicação" />
+      </div>
+      <div class="modal-footer">
+        <button class="btn-modal-cancel" data-close="modalEtapa">Cancelar</button>
+        <button class="btn-modal-confirm" id="btnCriarEtapa">Criar Etapa</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Bloco Secundário (criar/ver) -->
+  <div class="modal-overlay hidden" id="modalBloco">
+    <div class="modal">
+      <div class="modal-header">
+        <h3 class="modal-title" id="modalBlocoTitle">Novo Bloco</h3>
+        <button class="modal-close" data-close="modalBloco">✕</button>
+      </div>
+      <div class="modal-body">
+        <input type="hidden" id="blocoEtapaCtx" />
+        <input type="hidden" id="blocoIdCtx" />
+
+        <label class="field-label">Nome do Bloco *</label>
+        <input class="field-input" id="blocoNomeInput" type="text" placeholder="Ex: Comandos Termux" />
+
+        <label class="field-label">Conteúdo</label>
+        <textarea class="field-input field-textarea field-mono" id="blocoConteudoInput" rows="8" placeholder="Links, comandos, anotações..."></textarea>
+
+        <div id="blocoDataRow" class="hidden">
+          <span class="field-label" style="display:inline">Última edição:</span>
+          <span id="blocoDataDisplay" style="font-size:0.78rem;color:var(--text-dim);margin-left:6px;"></span>
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-copy-bloco" id="btnCopyBlocoContent">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2"/><path d="M5 15H4a2 2 0 01-2-2V4a2 2 0 012-2h9a2 2 0 012 2v1"/></svg>
+          Copiar Conteúdo
+        </button>
+        <div style="display:flex;gap:8px;margin-left:auto">
+          <button class="btn-modal-cancel" data-close="modalBloco">Fechar</button>
+          <button class="btn-modal-confirm" id="btnSalvarBloco">Salvar</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Confirmar exclusão -->
+  <div class="modal-overlay hidden" id="modalConfirm">
+    <div class="modal modal-sm">
+      <div class="modal-header">
+        <h3 class="modal-title">Confirmar Exclusão</h3>
+        <button class="modal-close" data-close="modalConfirm">✕</button>
+      </div>
+      <div class="modal-body">
+        <p class="modal-confirm-text" id="modalConfirmText">Tem certeza que deseja excluir?</p>
+      </div>
+      <div class="modal-footer">
+        <button class="btn-modal-cancel" data-close="modalConfirm">Cancelar</button>
+        <button class="btn-modal-danger" id="btnConfirmDelete">Excluir</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
